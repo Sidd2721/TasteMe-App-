@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.tabletaste.standindemo",
+      "sha256_cert_fingerprints": ["91:EF:27:2D:F0:09:A5:4A:06:87:0D:95:BB:31:19:21:E8:8D:40:24:D5:6E:FA:C5:55:D0:76:D1:E8:3B:FA:77"]
+    }
+  }
+]

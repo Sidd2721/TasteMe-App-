@@ -1,0 +1,13 @@
+{
+  "name": "@demo/shared",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./price-calculator": "./src/price-calculator.ts"
+  },
+  "scripts": {
+    "test": "vitest run"
+  }
+}

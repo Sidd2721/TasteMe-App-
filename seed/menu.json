@@ -1,0 +1,1369 @@
+{
+  "content_profile": "standin",
+  "source": {
+    "site": "https://tasteme.in",
+    "bundle": "https://tasteme.in/assets/index-LCJi9q3N.js",
+    "retrieved_at": "2026-12-06T20:58:09.158Z",
+    "robots_txt": "https://tasteme.in/robots.txt (HTTP 404 during pre-flight)",
+    "sitemap": "https://tasteme.in/sitemap.xml (HTTP 404 during pre-flight)",
+    "source_currency": "AED",
+    "price_note": "Stand-in reference prices only; confirm client currency and final pricing."
+  },
+  "categories": [
+    {
+      "id": "chaat",
+      "name": "Chaats & Specials",
+      "short_name": "Chaats",
+      "source_image": "/images/panipuri.webp",
+      "position": 0
+    },
+    {
+      "id": "pavbhaji",
+      "name": "Pav Bhaji Specials",
+      "short_name": "Pav Bhaji",
+      "source_image": "/images/pavbhaji.webp",
+      "position": 1
+    },
+    {
+      "id": "paratha",
+      "name": "Parathas",
+      "short_name": "Parathas",
+      "source_image": "/images/paratha.webp",
+      "position": 2
+    },
+    {
+      "id": "pulav",
+      "name": "Classic Pulav",
+      "short_name": "Pulav",
+      "source_image": "/images/pulav.webp",
+      "position": 3
+    },
+    {
+      "id": "chinese",
+      "name": "Chinese Specials",
+      "short_name": "Chinese",
+      "source_image": "/images/noodles.webp",
+      "position": 4
+    },
+    {
+      "id": "sandwich",
+      "name": "Sandwiches",
+      "short_name": "Sandwiches",
+      "source_image": "/images/sandwich_photo.webp",
+      "position": 5
+    },
+    {
+      "id": "cream",
+      "name": "Cream Bowls",
+      "short_name": "Cream Bowls",
+      "source_image": "/art/cb-0.svg",
+      "position": 6
+    },
+    {
+      "id": "juice",
+      "name": "Fresh Juices",
+      "short_name": "Juices",
+      "source_image": "/art/dk-0.svg",
+      "position": 7
+    },
+    {
+      "id": "shake",
+      "name": "Milkshakes",
+      "short_name": "Milkshakes",
+      "source_image": "/art/dk-13.svg",
+      "position": 8
+    },
+    {
+      "id": "addon",
+      "name": "Add-ons",
+      "short_name": "Vada Pav & Chai",
+      "source_image": "/images/vadapav.webp",
+      "position": 9
+    }
+  ],
+  "items": [
+    {
+      "id": "chaat-pani-puri-golgappa",
+      "category_id": "chaat",
+      "name": "Pani Puri (Golgappa)",
+      "description": "Crispy puris filled with spiced potatoes and tangy mint water.",
+      "price_minor": 1200,
+      "source_image": "/images/panipuri.webp",
+      "image": null,
+      "tags": [
+        "Signature"
+      ],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "chaat-sev-puri",
+      "category_id": "chaat",
+      "name": "Sev Puri",
+      "description": "Flat puris topped with chutneys, sev, potatoes and onions.",
+      "price_minor": 1300,
+      "source_image": "/images/chaat.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "chaat-bhel-puri",
+      "category_id": "chaat",
+      "name": "Bhel Puri",
+      "description": "Puffed rice tossed with chutneys, veggies and spices.",
+      "price_minor": 1200,
+      "source_image": "/images/chaat.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "chaat-dahi-puri",
+      "category_id": "chaat",
+      "name": "Dahi Puri",
+      "description": "Mini puris filled with sweet yogurt, chutneys and sev.",
+      "price_minor": 1400,
+      "source_image": "/images/panipuri.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "chaat-ragda-pattice",
+      "category_id": "chaat",
+      "name": "Ragda Pattice",
+      "description": "Potato patties with white peas curry, chutneys and onions.",
+      "price_minor": 1500,
+      "source_image": "/images/chaat.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "chaat-aloo-chaat",
+      "category_id": "chaat",
+      "name": "Aloo Chaat",
+      "description": "Fried potato cubes tossed in tangy masala and lemon juice.",
+      "price_minor": 1300,
+      "source_image": "/images/chaat.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "chaat-samosa-chaat",
+      "category_id": "chaat",
+      "name": "Samosa Chaat",
+      "description": "Crushed samosas topped with chole, chutneys and yogurt.",
+      "price_minor": 1500,
+      "source_image": "/images/chaat.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pavbhaji-classic-mumbai-pav-bhaji",
+      "category_id": "pavbhaji",
+      "name": "Classic Mumbai Pav Bhaji",
+      "description": "Traditional spicy mashed vegetable curry with butter-toasted pav.",
+      "price_minor": 1800,
+      "source_image": "/images/pavbhaji.webp",
+      "image": null,
+      "tags": [
+        "Signature"
+      ],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pavbhaji-extra-butter-pav-bhaji",
+      "category_id": "pavbhaji",
+      "name": "Extra Butter Pav Bhaji",
+      "description": "Double the butter, double the flavour. Rich, creamy and indulgent.",
+      "price_minor": 2000,
+      "source_image": "/images/pavbhaji.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pavbhaji-cheese-pav-bhaji",
+      "category_id": "pavbhaji",
+      "name": "Cheese Pav Bhaji",
+      "description": "Topped with melted cheese for the ultimate comfort bite.",
+      "price_minor": 2200,
+      "source_image": "/images/pavbhaji.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pavbhaji-paneer-pav-bhaji",
+      "category_id": "pavbhaji",
+      "name": "Paneer Pav Bhaji",
+      "description": "Cottage cheese blended into the bhaji for a smooth, protein-rich twist.",
+      "price_minor": 2200,
+      "source_image": "/images/pavbhaji.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pavbhaji-jain-pav-bhaji",
+      "category_id": "pavbhaji",
+      "name": "Jain Pav Bhaji",
+      "description": "No onion, no garlic. The same authentic taste with select veggies.",
+      "price_minor": 1800,
+      "source_image": "/images/pavbhaji.webp",
+      "image": null,
+      "tags": [
+        "Jain"
+      ],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pavbhaji-masala-pav-bhaji",
+      "category_id": "pavbhaji",
+      "name": "Masala Pav Bhaji",
+      "description": "Pav sautéed directly in spicy bhaji masala for an extra kick.",
+      "price_minor": 1900,
+      "source_image": "/images/pavbhaji.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "paratha-aloo-paratha",
+      "category_id": "paratha",
+      "name": "Aloo Paratha",
+      "description": "Stuffed with spiced mashed potatoes, served with butter and curd.",
+      "price_minor": 1500,
+      "source_image": "/images/paratha.webp",
+      "image": null,
+      "tags": [
+        "Signature"
+      ],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "paratha-gobi-paratha",
+      "category_id": "paratha",
+      "name": "Gobi Paratha",
+      "description": "Filled with seasoned cauliflower and herbs. A North Indian favourite.",
+      "price_minor": 1500,
+      "source_image": "/images/paratha.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "paratha-paneer-paratha",
+      "category_id": "paratha",
+      "name": "Paneer Paratha",
+      "description": "Soft paratha stuffed with grated paneer, coriander and mild spices.",
+      "price_minor": 1800,
+      "source_image": "/images/paratha.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "paratha-methi-paratha",
+      "category_id": "paratha",
+      "name": "Methi Paratha",
+      "description": "Fresh fenugreek leaves kneaded into the dough for a healthy twist.",
+      "price_minor": 1500,
+      "source_image": "/images/paratha.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "paratha-onion-paratha",
+      "category_id": "paratha",
+      "name": "Onion Paratha",
+      "description": "Crispy paratha stuffed with spiced onions and coriander.",
+      "price_minor": 1400,
+      "source_image": "/images/paratha.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "paratha-mix-veg-paratha",
+      "category_id": "paratha",
+      "name": "Mix Veg Paratha",
+      "description": "Stuffed with a medley of vegetables and aromatic masala.",
+      "price_minor": 1600,
+      "source_image": "/images/paratha.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pulav-veg-pulav",
+      "category_id": "pulav",
+      "name": "Veg Pulav",
+      "description": "Fragrant basmati rice with mixed vegetables, mild spices and herbs.",
+      "price_minor": 1600,
+      "source_image": "/images/pulav.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pulav-peas-pulav",
+      "category_id": "pulav",
+      "name": "Peas Pulav",
+      "description": "Simple, aromatic pulav with green peas and subtle whole spices.",
+      "price_minor": 1500,
+      "source_image": "/images/pulav.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pulav-jeera-pulav",
+      "category_id": "pulav",
+      "name": "Jeera Pulav",
+      "description": "Basmati rice tempered with cumin seeds. Light and perfect with curries.",
+      "price_minor": 1400,
+      "source_image": "/images/pulav.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pulav-paneer-pulav",
+      "category_id": "pulav",
+      "name": "Paneer Pulav",
+      "description": "Rice tossed with cottage cheese cubes, bell peppers and Indian spices.",
+      "price_minor": 1900,
+      "source_image": "/images/pulav.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pulav-kashmiri-pulav",
+      "category_id": "pulav",
+      "name": "Kashmiri Pulav",
+      "description": "Sweet and savoury rice with dry fruits, pineapple and saffron.",
+      "price_minor": 1900,
+      "source_image": "/images/pulav.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "pulav-tawa-pulav-mumbai-style",
+      "category_id": "pulav",
+      "name": "Tawa Pulav (Mumbai Style)",
+      "description": "Spicy street-style rice tossed on a tawa with pav bhaji masala.",
+      "price_minor": 1700,
+      "source_image": "/images/pulav.webp",
+      "image": null,
+      "tags": [
+        "Signature"
+      ],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "chinese-veg-fried-rice",
+      "category_id": "chinese",
+      "name": "Veg Fried Rice",
+      "description": "Classic wok-tossed rice with fresh vegetables and soy sauce.",
+      "price_minor": 1700,
+      "source_image": "/images/noodles.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "chinese-veg-hakka-noodles",
+      "category_id": "chinese",
+      "name": "Veg Hakka Noodles",
+      "description": "Stir-fried noodles with crunchy veggies and light seasoning.",
+      "price_minor": 1700,
+      "source_image": "/images/hakka.webp",
+      "image": null,
+      "tags": [
+        "Signature"
+      ],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "chinese-veg-manchurian-dry-gravy",
+      "category_id": "chinese",
+      "name": "Veg Manchurian (Dry / Gravy)",
+      "description": "Crispy veggie balls in a spicy, tangy sauce.",
+      "price_minor": 1800,
+      "source_image": "/images/noodles.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "preparation",
+          "name": "Preparation",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "dry",
+              "name": "Dry",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "gravy",
+              "name": "Gravy",
+              "price_delta_minor": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chinese-chilli-paneer",
+      "category_id": "chinese",
+      "name": "Chilli Paneer",
+      "description": "Paneer cubes tossed with onions, capsicum and Chinese sauces.",
+      "price_minor": 2000,
+      "source_image": "/images/noodles.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "chinese-schezwan-fried-rice",
+      "category_id": "chinese",
+      "name": "Schezwan Fried Rice",
+      "description": "Spicy rice with bold garlic and Schezwan flavour.",
+      "price_minor": 1800,
+      "source_image": "/images/noodles.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "chinese-triple-schezwan-noodles",
+      "category_id": "chinese",
+      "name": "Triple Schezwan Noodles",
+      "description": "Noodles, rice and Schezwan gravy in one plate. A street-style favourite.",
+      "price_minor": 2200,
+      "source_image": "/images/hakka.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "sandwich-veg-sandwich",
+      "category_id": "sandwich",
+      "name": "Veg Sandwich",
+      "description": "Fresh veggies, butter and chutney layered between toasted bread.",
+      "price_minor": 1200,
+      "source_image": "/images/sandwich.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "sandwich-veg-grilled-sandwich",
+      "category_id": "sandwich",
+      "name": "Veg Grilled Sandwich",
+      "description": "Crispy outside, cheesy inside, loaded with spiced vegetables.",
+      "price_minor": 1400,
+      "source_image": "/images/sandwich_photo.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "sandwich-cheese-veg-sandwich",
+      "category_id": "sandwich",
+      "name": "Cheese Veg Sandwich",
+      "description": "Classic sandwich with melted cheese and butter-grilled bread.",
+      "price_minor": 1500,
+      "source_image": "/images/sandwich.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "sandwich-paneer-sandwich",
+      "category_id": "sandwich",
+      "name": "Paneer Sandwich",
+      "description": "Cottage cheese filling with masala, onions and tangy chutney.",
+      "price_minor": 1600,
+      "source_image": "/images/sandwich_photo.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "sandwich-club-sandwich",
+      "category_id": "sandwich",
+      "name": "Club Sandwich",
+      "description": "Triple-layer sandwich with veggies, cheese and mayo. A full meal in a bite.",
+      "price_minor": 1800,
+      "source_image": "/images/sandwich_photo.webp",
+      "image": null,
+      "tags": [
+        "Signature"
+      ],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "sandwich-corn-and-cheese-sandwich",
+      "category_id": "sandwich",
+      "name": "Corn & Cheese Sandwich",
+      "description": "Sweet corn, cheese and herbs. Creamy and comforting.",
+      "price_minor": 1500,
+      "source_image": "/images/sandwich.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "addon-vada-pav",
+      "category_id": "addon",
+      "name": "Vada Pav",
+      "description": "Mumbai's iconic potato fritter pav served with chutneys.",
+      "price_minor": 800,
+      "source_image": "/images/vadapav.webp",
+      "image": null,
+      "tags": [
+        "Signature"
+      ],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "addon-chai",
+      "category_id": "addon",
+      "name": "Chai",
+      "description": "Perfect spiced Indian tea to complete the meal.",
+      "price_minor": 500,
+      "source_image": "/images/chai.webp",
+      "image": null,
+      "tags": [
+        "Signature"
+      ],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "addon-beverages",
+      "category_id": "addon",
+      "name": "Beverages",
+      "description": "Refreshing cold drinks to balance the spice.",
+      "price_minor": 600,
+      "source_image": "/images/vending.webp",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "juice-orange-juice",
+      "category_id": "juice",
+      "name": "Orange Juice (350 ml)",
+      "description": "Freshly squeezed orange juice, bright and tangy.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-0.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-watermelon-juice",
+      "category_id": "juice",
+      "name": "Watermelon Juice (350 ml)",
+      "description": "Cool, sweet watermelon blended fresh for hot GCC afternoons.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-1.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-mango-juice",
+      "category_id": "juice",
+      "name": "Mango Juice (350 ml)",
+      "description": "Thick, ripe mango juice. A Bombay summer in a cup.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-2.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-pineapple-juice",
+      "category_id": "juice",
+      "name": "Pineapple Juice (350 ml)",
+      "description": "Sweet and sharp pineapple juice.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-3.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-pomegranate-juice",
+      "category_id": "juice",
+      "name": "Pomegranate Juice (350 ml)",
+      "description": "Ruby-red anar juice, sweet with a gentle tang.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-4.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-apple-juice",
+      "category_id": "juice",
+      "name": "Apple Juice (350 ml)",
+      "description": "Crisp apples pressed into a light, refreshing juice.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-5.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-sweet-lime-mosambi-juice",
+      "category_id": "juice",
+      "name": "Sweet Lime (Mosambi) Juice (350 ml)",
+      "description": "Classic mosambi juice, gently sweet and easy to drink.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-6.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-lemon-mint-juice",
+      "category_id": "juice",
+      "name": "Lemon Mint Juice (350 ml)",
+      "description": "Lemon and fresh mint. Sharp, cooling and refreshing.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-7.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-carrot-juice",
+      "category_id": "juice",
+      "name": "Carrot Juice (350 ml)",
+      "description": "Carrot juice, earthy and naturally sweet.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-8.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-beetroot-juice",
+      "category_id": "juice",
+      "name": "Beetroot Juice (350 ml)",
+      "description": "Deep red beetroot juice, earthy and smooth.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-9.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-grape-juice",
+      "category_id": "juice",
+      "name": "Grape Juice (350 ml)",
+      "description": "Black grape juice, sweet, rich and refreshing.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-10.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-kiwi-juice",
+      "category_id": "juice",
+      "name": "Kiwi Juice (350 ml)",
+      "description": "Tangy kiwi blended smooth with a hint of sweetness.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-11.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "juice-strawberry-juice",
+      "category_id": "juice",
+      "name": "Strawberry Juice (350 ml)",
+      "description": "Fresh strawberry juice, sweet and bright.",
+      "price_minor": 1400,
+      "source_image": "/art/dk-12.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shake-strawberry-milkshake",
+      "category_id": "shake",
+      "name": "Strawberry Milkshake (350 ml)",
+      "description": "Creamy strawberry milkshake topped with whipped cream.",
+      "price_minor": 1800,
+      "source_image": "/art/dk-13.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shake-mango-milkshake",
+      "category_id": "shake",
+      "name": "Mango Milkshake (350 ml)",
+      "description": "Thick mango milkshake made with ripe mango pulp.",
+      "price_minor": 1800,
+      "source_image": "/art/dk-14.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shake-chocolate-milkshake",
+      "category_id": "shake",
+      "name": "Chocolate Milkshake (350 ml)",
+      "description": "Rich chocolate shake with chocolate sauce and shavings.",
+      "price_minor": 1800,
+      "source_image": "/art/dk-15.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shake-vanilla-milkshake",
+      "category_id": "shake",
+      "name": "Vanilla Milkshake (350 ml)",
+      "description": "Classic vanilla milkshake, smooth and creamy.",
+      "price_minor": 1800,
+      "source_image": "/art/dk-16.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shake-blueberry-milkshake",
+      "category_id": "shake",
+      "name": "Blueberry Milkshake (350 ml)",
+      "description": "Blueberry milkshake with a swirl of berry sauce.",
+      "price_minor": 1800,
+      "source_image": "/art/dk-17.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shake-avocado-milkshake",
+      "category_id": "shake",
+      "name": "Avocado Milkshake (350 ml)",
+      "description": "Silky avocado milkshake, lightly sweet.",
+      "price_minor": 1800,
+      "source_image": "/art/dk-18.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shake-sitaphal-milkshake",
+      "category_id": "shake",
+      "name": "Sitaphal Milkshake (350 ml)",
+      "description": "Custard apple milkshake, a Mumbai favourite.",
+      "price_minor": 1800,
+      "source_image": "/art/dk-19.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shake-mulberry-milkshake",
+      "category_id": "shake",
+      "name": "Mulberry Milkshake (350 ml)",
+      "description": "Mulberry milkshake with a deep berry flavour.",
+      "price_minor": 1800,
+      "source_image": "/art/dk-20.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "shake-apricot-milkshake",
+      "category_id": "shake",
+      "name": "Apricot Milkshake (350 ml)",
+      "description": "Apricot milkshake, sweet, fruity and smooth.",
+      "price_minor": 1800,
+      "source_image": "/art/dk-21.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": [
+        {
+          "id": "size",
+          "name": "Cup size",
+          "min": 1,
+          "max": 1,
+          "options": [
+            {
+              "id": "350-ml",
+              "name": "350 ml",
+              "price_delta_minor": 0
+            },
+            {
+              "id": "500-ml",
+              "name": "500 ml",
+              "price_delta_minor": 400
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cream-strawberry-cream-bowl",
+      "category_id": "cream",
+      "name": "Strawberry Cream Bowl",
+      "description": "Thick strawberry cream topped with fresh strawberries and crunchy granola.",
+      "price_minor": 2200,
+      "source_image": "/art/cb-0.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "cream-mango-cream-bowl",
+      "category_id": "cream",
+      "name": "Mango Cream Bowl",
+      "description": "Ripe mango cream with juicy mango cubes and toasted granola.",
+      "price_minor": 2200,
+      "source_image": "/art/cb-1.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "cream-chocolate-cream-bowl",
+      "category_id": "cream",
+      "name": "Chocolate Cream Bowl",
+      "description": "Rich chocolate cream with chocolate chunks, curls and banana slices.",
+      "price_minor": 2200,
+      "source_image": "/art/cb-2.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "cream-blueberry-cream-bowl",
+      "category_id": "cream",
+      "name": "Blueberry Cream Bowl",
+      "description": "Velvety blueberry cream piled with plump blueberries and granola.",
+      "price_minor": 2200,
+      "source_image": "/art/cb-3.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "cream-mulberry-cream-bowl",
+      "category_id": "cream",
+      "name": "Mulberry Cream Bowl",
+      "description": "Deep mulberry cream topped with fresh mulberries and crunchy granola.",
+      "price_minor": 2200,
+      "source_image": "/art/cb-4.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "cream-sitaphal-cream-bowl",
+      "category_id": "cream",
+      "name": "Sitaphal Cream Bowl",
+      "description": "Silky custard apple cream, a Mumbai favourite, with sitaphal pulp and almonds.",
+      "price_minor": 2200,
+      "source_image": "/art/cb-5.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    },
+    {
+      "id": "cream-apricot-cream-bowl",
+      "category_id": "cream",
+      "name": "Apricot Cream Bowl",
+      "description": "Sunny apricot cream with apricot halves and toasted almonds.",
+      "price_minor": 2200,
+      "source_image": "/art/cb-6.svg",
+      "image": null,
+      "tags": [],
+      "available": true,
+      "modifier_groups": []
+    }
+  ]
+}

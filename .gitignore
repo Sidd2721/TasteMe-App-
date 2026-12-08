@@ -1,0 +1,24 @@
+node_modules/
+dist/
+.vite/
+.env
+.env.*
+!.env.example
+# Local credentials and Android signing material
+android/keystore.properties
+android/local.properties
+*.keystore
+*.jks
+android/.tabletaste-release-secret
+# Generated build, test, deployment, and release artifacts
+android/.gradle/
+android/build/
+android/app/build/
+release-output/
+test-results/
+playwright-report/
+docs/test-runs/playwright-report/
+.wrangler/
+supabase/.temp/
+supabase/.branches/
+docs/test-runs/*.log

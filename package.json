@@ -1,0 +1,57 @@
+{
+  "name": "restaurant-demo-platform",
+  "private": true,
+  "version": "0.3.0",
+  "packageManager": "npm@11.17.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:customer": "npm run dev --workspace=@demo/customer",
+    "dev:admin": "npm run dev --workspace=@demo/admin",
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspace=@demo/shared",
+    "test:e2e": "playwright test",
+    "verify:content": "node scripts/verify-content.mjs",
+    "sync:pricing": "node scripts/sync-shared-pricing.mjs",
+    "verify:pricing": "node scripts/verify-shared-pricing.mjs",
+    "verify:hardening": "node scripts/verify-hardening.mjs",
+    "check:release": "node scripts/check-release.mjs",
+    "scrape:standin": "node scripts/scrape-standin-menu.mjs",
+    "apk:sync": "node scripts/check-android-env.mjs && npm run build --workspace=@demo/customer && npx cap sync android",
+    "apk:open": "npx cap open android"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.0",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^24.10.1",
+    "@types/qrcode": "^1.5.5",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.18",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.6",
+    "vitest": "^4.0.16",
+    "wrangler": "^4.171.1"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.1.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/barcode-scanner": "^4.0.1",
+    "@capacitor/browser": "^9.0.2",
+    "@capacitor/core": "^9.1.0",
+    "@capacitor/filesystem": "^9.0.0",
+    "@capacitor/geolocation": "^9.0.0",
+    "@capacitor/local-notifications": "^9.0.0",
+    "@capacitor/network": "^9.0.2",
+    "@capacitor/preferences": "^9.0.2",
+    "@capacitor/share": "^9.0.2",
+    "@supabase/supabase-js": "^2.120.0",
+    "jspdf": "^4.2.1",
+    "qrcode": "^1.5.4"
+  }
+}

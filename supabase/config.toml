@@ -1,0 +1,54 @@
+project_id = "sdaikcsgytnnragxgvxr"
+
+[api]
+enabled = true
+port = 55321
+schemas = ["public", "graphql_public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 1000
+
+[db]
+port = 55322
+major_version = 17
+
+[studio]
+enabled = true
+port = 55323
+
+[auth]
+enabled = true
+site_url = "http://127.0.0.1:5173"
+additional_redirect_urls = ["http://localhost:5173", "https://localhost", "https://tabletaste-customer-demo.pages.dev", "com.tabletaste.standindemo://auth/callback", "com.tabletaste.standindemo://auth/checkout"]
+jwt_expiry = 3600
+enable_refresh_token_rotation = true
+enable_manual_linking = true
+enable_anonymous_sign_ins = true
+
+[auth.email]
+enable_signup = true
+double_confirm_changes = true
+enable_confirmations = false
+
+[functions.create-order]
+verify_jwt = true
+
+[functions.mock-payment]
+verify_jwt = true
+
+[functions.verify-pickup]
+verify_jwt = true
+
+[functions.demo-reset]
+verify_jwt = true
+
+[functions.create-stripe-checkout]
+verify_jwt = true
+
+[functions.stripe-webhook]
+verify_jwt = false
+
+[functions.update-order-status]
+verify_jwt = true
+
+[functions.delete-my-account]
+verify_jwt = true

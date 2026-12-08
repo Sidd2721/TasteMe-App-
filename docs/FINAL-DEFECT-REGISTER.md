@@ -1,6 +1,6 @@
 # Final defect register
 
-Opened: 2026-12-09 (Asia/Kolkata)  
+Opened: 2026-12-09 (Asia/Kolkata)
 Source of truth: inspected source and executable checks, not earlier completion summaries.
 
 | ID | Priority | Confirmed defect | Planned resolution | Acceptance evidence |

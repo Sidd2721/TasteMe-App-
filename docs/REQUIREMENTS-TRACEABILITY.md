@@ -1,6 +1,6 @@
 # Premium refinement acceptance matrix
 
-Created: 2026-12-09 (Asia/Kolkata)  
+Created: 2026-12-09 (Asia/Kolkata)
 Scope: TableTaste Stand-in demo — source, hosted web application, Supabase backend, and Android release.
 
 Status meanings: **Gap** = confirmed missing or incomplete; **Needs verification** = implementation exists but lacks current evidence; **Blocked** = cannot be truthfully completed without a human-controlled external action; **Passed** = only assigned after two recorded verification passes.

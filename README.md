@@ -35,7 +35,7 @@ npm run dev:customer
 npm run dev:admin
 ```
 
-Customer preview: `http://127.0.0.1:5173`  
+Customer preview: `http://127.0.0.1:5173`
 Admin preview: `http://127.0.0.1:5174`
 
 ## Verification
